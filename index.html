@@ -1,0 +1,48 @@
+<html>
+
+<head>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <main>
+    <section id="selector" class="selector-container">
+      <input type="color" name="color" id="color-picker" class="color-picker" value="#f55a5a">
+      <select name="color-scheme" id="color-scheme">
+        <option value="monochrome">Monochrome</option>
+        <option value="monochrome-dark">Monochrome-dark</option>
+        <option value="monochrome-light">Monochrome-light</option>
+        <option value="analogic">Analogic</option>
+        <option value="complement">Complement</option>
+        <option value="analogic-complement">Analogic-complement</option>
+        <option value="triad">Triad</option>
+      </select>
+      <button type="button" class="get-color-button" id="submit">Get color scheme</button>
+    </section>
+    <section id="colors" class="colors-container">
+      <div class="color-col">
+        <div class="color" id="color_1" style="background: blue;"></div>
+        <p class="color-hex" id="color_1_text">HEX</p>
+      </div>
+      <div class="color-col">
+        <div class="color" id="color_2" style="background: red;"></div>
+        <p class="color-hex" id="color_2_text">HEX</p>
+      </div>
+      <div class="color-col">
+        <div class="color" id="color_3" style="background: green;"></div>
+        <p class="color-hex" id="color_3_text">HEX</p>
+      </div>
+      <div class="color-col">
+        <div class="color" id="color_4" style="background: yellow;"></div>
+        <p class="color-hex" id="color_4_text">HEX</p>
+      </div>
+      <div class="color-col">
+        <div class="color" id="color_5" style="background: orange;"></div>
+        <p class="color-hex" id="color_5_text">HEX</p>
+      </div>
+    </section>
+  </main>
+  <script src="index.js"></script>
+</body>
+
+</html>
